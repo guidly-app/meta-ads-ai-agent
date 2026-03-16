@@ -1,0 +1,52 @@
+STRATEGY_SCHEMA = {
+    "name": "marketing_strategy",
+    "schema": {
+        "type": "object",
+        "additionalProperties": False,
+        "properties": {
+            "diagnostico": {"type": "string"},
+            "objetivo": {"type": "string"},
+            "icp_persona": {"type": "string"},
+            "dores_desejos_objecoes_gatilhos": {"type": "string"},
+            "posicionamento_proposta_valor": {"type": "string"},
+            "oferta_ideal": {"type": "string"},
+            "estrategia_campanha": {"type": "string"},
+            "estruturas_segmentacao": {"type": "string"},
+            "estrategia_criativos": {"type": "string"},
+            "ideias_anuncios": {"type": "string"},
+            "roteiros_video": {"type": "string"},
+            "copies": {"type": "string"},
+            "ideias_artes": {"type": "string"},
+            "fluxo_whatsapp": {"type": "string"},
+            "scripts_sdr_comercial": {"type": "string"},
+            "quebra_objecoes": {"type": "string"},
+            "plano_otimizacao": {"type": "string"},
+            "erros_evitar": {"type": "string"},
+            "testes_ab": {"type": "string"},
+            "plano_30_dias": {"type": "string"}
+        },
+        "required": [
+            "diagnostico",
+            "objetivo",
+            "icp_persona",
+            "dores_desejos_objecoes_gatilhos",
+            "posicionamento_proposta_valor",
+            "oferta_ideal",
+            "estrategia_campanha",
+            "estruturas_segmentacao",
+            "estrategia_criativos",
+            "ideias_anuncios",
+            "roteiros_video",
+            "copies",
+            "ideias_artes",
+            "fluxo_whatsapp",
+            "scripts_sdr_comercial",
+            "quebra_objecoes",
+            "plano_otimizacao",
+            "erros_evitar",
+            "testes_ab",
+            "plano_30_dias"
+        ]
+    },
+    "strict": True
+}

@@ -1,0 +1,139 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Meta Ads AI Agent API",
+    "version": "4.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://SEU-ENDPOINT.com"
+    }
+  ],
+  "paths": {
+    "/health": {
+      "get": {
+        "operationId": "healthCheck",
+        "summary": "Health check",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/strategy": {
+      "post": {
+        "operationId": "generateStrategy",
+        "summary": "Gerar estratégia Meta Ads",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "briefing": {
+                    "type": "string"
+                  },
+                  "structured": {
+                    "type": "boolean"
+                  },
+                  "export_docx": {
+                    "type": "boolean"
+                  },
+                  "export_pdf": {
+                    "type": "boolean"
+                  },
+                  "usar_conhecimento": {
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "briefing"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Estratégia gerada"
+          }
+        }
+      }
+    },
+    "/metrics/analyze": {
+      "post": {
+        "operationId": "analyzeMetrics",
+        "summary": "Analisar métricas",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "briefing": {
+                    "type": "string"
+                  },
+                  "metricas": {
+                    "type": "array",
+                    "items": {
+                      "type": "object"
+                    }
+                  },
+                  "export_xlsx": {
+                    "type": "boolean"
+                  },
+                  "export_pdf": {
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "metricas"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Análise concluída"
+          }
+        }
+      }
+    },
+    "/sales/scripts": {
+      "post": {
+        "operationId": "generateSalesScripts",
+        "summary": "Gerar scripts comerciais",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "contexto": {
+                    "type": "string"
+                  },
+                  "export_docx": {
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "contexto"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Scripts gerados"
+          }
+        }
+      }
+    }
+  }
+}
